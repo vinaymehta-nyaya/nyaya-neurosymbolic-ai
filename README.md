@@ -1,5 +1,8 @@
 # Nyaya Neuro-Symbolic Architecture (`nyaya-neurosymbolic-ai`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25050915.svg)](https://doi.org/10.5281/zenodo.25050915)
+
+
 Official code, benchmark manifests, empirical evaluation outputs, and figure-generation scripts for the manuscript:
 
 > **Attention Is Not Enough: Safe and Trustworthy AI Through Neuro-Symbolic Architecture**  
