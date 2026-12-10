@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite the accompanying manuscript."
+title: "Attention is not enough: A Neuro-Symbolic Architecture for Runtime Assurance in LLM-driven Systems"
+authors:
+  - family-names: "Mehta"
+    given-names: "Vinay"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-09"

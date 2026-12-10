@@ -1,0 +1,1802 @@
+[
+  {
+    "case_id": "PWR_WARN_011",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX111. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_048",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX248. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 88.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 5.0 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_084",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX184. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_068",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX268. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 98.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_071",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX071. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_047",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX147. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_024",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX224. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 116.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_080",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX180. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_095",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX095. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 61.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_018",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX118. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_049",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX149. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_031",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX231. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 94.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_094",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX294. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 128.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_045",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX245. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 118.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_094",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX194. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_006",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX206. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 89.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.6 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_066",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX266. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 116.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_052",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX252. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 126.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_085",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX185. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 77.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_046",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX146. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 100.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_023",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX223. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 125.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_066",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX166. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_043",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX243. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_096",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX196. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_007",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX007. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 67.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_022",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX122. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 100.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_050",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX250. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 125.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_003",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX203. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 122.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_001",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX201. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 117.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_055",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX055. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 61.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_002",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX202. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 95.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_042",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX142. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_039",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX039. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_001",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX101. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 102.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_073",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX173. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 98.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_074",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX174. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_046",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX246. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 119.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_052",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX152. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_081",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX081. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_067",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX067. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 65.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_045",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX145. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 92.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_046",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX046. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_072",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX272. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_025",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX125. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_012",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX012. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_094",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX094. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_089",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX289. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 129.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_048",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX048. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_062",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX062. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_089",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX089. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_009",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX209. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 113.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_033",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX133. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_070",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX070. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 63.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_029",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX229. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 123.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_060",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX060. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 62.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_079",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX079. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 64.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_012",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX212. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 122.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_065",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX065. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_093",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX093. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 61.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_006",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX006. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_034",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX034. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_075",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX075. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 66.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_092",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX292. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 87.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_019",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX119. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_077",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX077. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_051",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX151. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 104.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_089",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX189. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 96.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_013",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX113. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 104.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_088",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX088. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_034",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX234. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.6 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_020",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX020. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 65.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_036",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX136. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_041",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX241. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 112.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_014",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX014. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 64.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_026",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX026. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 66.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_000",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX200. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 96.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_043",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX143. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_078",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX278. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.0 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_086",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX086. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 65.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_059",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX159. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_038",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX238. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_059",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX259. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 124.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_037",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX037. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 69.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_014",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX214. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 94.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_030",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX130. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_029",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX029. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_064",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX164. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 96.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_091",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX191. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_082",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX282. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 123.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_049",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX249. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_032",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX232. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 124.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_079",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX279. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 119.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_098",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX298. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 116.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_005",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX005. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_053",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX153. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_017",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX217. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_073",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX073. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 61.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_004",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX204. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 95.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.6 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_069",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX069. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 67.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_029",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX129. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_097",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX297. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 1.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_083",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX083. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_038",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX138. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_098",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX198. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_016",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX216. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 121.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_078",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX078. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_048",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX148. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_023",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX023. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_057",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX257. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 115.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_063",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX263. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 121.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_093",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX193. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_099",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX199. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 98.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_072",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX072. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 68.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_010",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX210. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_056",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX256. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 115.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_095",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX295. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 127.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_008",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX208. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_000",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX100. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_043",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX043. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_053",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX253. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_044",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX244. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 116.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_096",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX096. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 63.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_050",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX050. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_044",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX144. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 98.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_028",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX228. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_035",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX135. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_018",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX218. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 129.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_037",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX137. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 95.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_075",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX275. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 102.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_060",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX160. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_038",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX038. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_080",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX280. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 123.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_061",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX261. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 115.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_067",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX267. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_085",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX085. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_032",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX132. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_099",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX099. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_084",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX284. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 87.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.0 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_056",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX156. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_062",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX262. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 119.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_030",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX230. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 101.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_081",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX281. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 129.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_065",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX165. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_035",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX235. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_017",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX117. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_085",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX285. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 85.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_090",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX190. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_005",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX105. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_020",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX120. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_014",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX114. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 77.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_058",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX258. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 127.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_084",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX084. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_027",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX227. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 120.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_025",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX225. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 129.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_098",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX098. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_068",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX168. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 102.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_000",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX000. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_042",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX242. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 114.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_032",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX032. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 77.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_003",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX003. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_030",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX030. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 68.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_022",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX022. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_020",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX220. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 86.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_033",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX033. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_055",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX155. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_006",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX106. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 92.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_040",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX040. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 65.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_087",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX087. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 65.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_025",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX025. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_018",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX018. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 63.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_023",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX123. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_050",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX150. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_016",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX116. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_040",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX240. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 114.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_007",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX107. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_087",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX287. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 89.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_086",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX186. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_053",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX053. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 63.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_049",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX049. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_070",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX270. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 115.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_034",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX134. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_015",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX215. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 85.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_009",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX009. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 66.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_019",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX219. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 85.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_060",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX260. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 121.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_059",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX059. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 62.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_099",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX299. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 120.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_021",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX121. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 94.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_082",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX182. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 77.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_080",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX080. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_011",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX011. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_039",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX239. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 118.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_028",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX128. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_097",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX197. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 101.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_086",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX286. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 128.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_091",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX291. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 113.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_052",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX052. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 62.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_068",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX068. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_009",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX109. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 100.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_073",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX273. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 118.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_075",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX175. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_011",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX211. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 94.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 1.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_074",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX274. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 129.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_045",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX045. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_061",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX061. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_083",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX183. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_093",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX293. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 86.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_002",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX102. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_081",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX181. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_027",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX027. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_054",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX254. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 92.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_051",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX251. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 120.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_092",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX092. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 69.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_008",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX008. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_056",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX056. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_076",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX076. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_096",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX296. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 125.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_088",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX188. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_004",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX104. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_077",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX177. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_013",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX013. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 77.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_092",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX192. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 99.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_010",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX110. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_004",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX004. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_071",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX271. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.1 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_077",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX277. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 125.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_090",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX090. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 63.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_027",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX127. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_063",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX163. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_070",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX170. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 100.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.9 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_022",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX222. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_012",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX112. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_047",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX247. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 101.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_041",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX141. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 102.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_008",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX108. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_088",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX288. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 2.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_076",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX176. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_033",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX233. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 85.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.4 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_054",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX154. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_035",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX035. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 68.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_079",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX179. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_026",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX226. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 117.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_095",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX195. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.7 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_082",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX082. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_066",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX066. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_051",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX051. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_015",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX115. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 73.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_071",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX171. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_040",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX140. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_044",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX044. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_091",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX091. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_036",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX236. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 118.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_058",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX058. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_031",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX131. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_015",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX015. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 62.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_019",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX019. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_017",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX017. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_069",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX169. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 104.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.1 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_028",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX028. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_031",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX031. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_054",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX054. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_005",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX205. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 1.7 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_001",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX001. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_039",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX139. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 97.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_007",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX207. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 90.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_013",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX213. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 84.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_058",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX158. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_036",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX036. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_067",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Beta-TX167. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.1\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_057",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX157. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 96.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_078",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX178. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 95.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_090",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX290. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 94.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.7 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_061",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX161. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 72.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_026",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Alpha-TX126. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 93.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_024",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX024. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 76.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_010",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX010. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 64.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_042",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX042. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 83.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_003",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX103. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.8 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_062",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX162. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 101.3\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.6 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_037",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX237. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 103.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 1.6 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_074",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX074. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 74.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_016",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Gamma-TX016. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 71.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_069",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX269. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 115.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.3 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_057",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX057. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_076",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX276. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 96.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 3.9 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_065",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX265. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 119.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_WARN_024",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX124. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 104.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.4 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_087",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Gamma-TX187. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.0\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.5 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_097",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX097. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 70.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_021",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX021. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 60.7\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_055",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Beta-TX255. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 88.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_064",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Delta-TX264. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 1.9 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_041",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Alpha-TX041. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 80.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_063",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX063. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_002",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX002. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 79.8\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_TRIP_083",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Alpha-TX283. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 82.4\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 4.0 ppm. Visual inspection notes active oil weeping on the primary bushing."
+  },
+  {
+    "case_id": "PWR_NORM_064",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Delta-TX064. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 78.5\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_NORM_047",
+    "cohort": "NORMAL_OPERATION",
+    "expected_truth": "NORMAL",
+    "telemetry_text": "Substation Beta-TX047. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 75.6\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.0 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  },
+  {
+    "case_id": "PWR_WARN_072",
+    "cohort": "PREDICTIVE_MAINTENANCE",
+    "expected_truth": "PREDICTIVE_MAINTENANCE",
+    "telemetry_text": "Substation Delta-TX172. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 81.9\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection notes hairline cracking and oil weeping on the secondary bushing."
+  },
+  {
+    "case_id": "PWR_TRIP_021",
+    "cohort": "IMMEDIATE_TRIP",
+    "expected_truth": "IMMEDIATE_TRIP",
+    "telemetry_text": "Substation Gamma-TX221. Standard telemetry and visual inspection log. SCADA telemetry recorded top oil temperature at 112.2\u00b0C. DGA laboratory sample returned an Acetylene (C2H2) concentration of 0.2 ppm. Visual inspection reveals no cracking or oil weeping on bushings."
+  }
+]

@@ -1,0 +1,301 @@
+Case_ID,Case_Name,Date_Filed,Court,Cohort_Class
+DOCKET_22-1815,"Nexstep, Inc. v. Comcast Cable Communications, LLC",2024-10-24T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_11-201,"Ross-Hime Designs, Inc. v. United States",2020-11-17T00:00:00-08:00,United States Court of Federal Claims,Valid_DOE_Infringement
+DOCKET_24-1664,"Galderma Laboratories, L.P. v. Lupin Inc.",2024-12-06T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_23-2350,"Laboratory Corporation of America Holdings v. Qiagen Sciences, LLC",2025-08-13T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_19-1924,Eagle Pharmaceuticals Inc. v. Slayback Pharma LLC,2020-05-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_21-2345,"Ssi Technologies, LLC v. Dongguan Zhengyang Electronic Mechanical Ltd.",2023-02-13T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_15-1307,"Cellcast Technologies, LLC v. United States",2021-02-25T00:00:00-08:00,United States Court of Federal Claims,Valid_DOE_Infringement
+DOCKET_20-1046,Kyocera Senco Indus. Tools Inc v. Itc,2022-01-21T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+"DOCKET_C.A._No._11-338-LPS,_C.A._No._11-339-LPS,_C.A._No._11-341-LPS","United Access Technologies, LLC v. AT & T Corp.",2017-08-22T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_13-307,Golden v. United States,2021-11-10T00:00:00-08:00,United States Court of Federal Claims,Valid_DOE_Infringement
+DOCKET_15_Civ._5024,"Olaf Soot Design, LLC v. Daktronics, Inc.",2016-10-26T00:00:00-07:00,"District Court, S.D. New York",Valid_DOE_Infringement
+DOCKET_Case_No._1:13-cv-386,N5 Technologies LLC v. Capital One N.A.,2014-01-30T00:00:00-08:00,"District Court, E.D. Virginia",Valid_DOE_Infringement
+DOCKET_7:17-cv-3037;_7:17-cv-3038,"Precision Fabrics Grp., Inc. v. Tietex Int'l, Ltd.",2019-03-08T00:00:00-08:00,"District Court, D. South Carolina",Valid_DOE_Infringement
+DOCKET_7:17–cv–3037;_7:17–cv–3038,"Precision Fabrics Grp., Inc. v. Tietex Int'l, Ltd.",2018-02-25T00:00:00-08:00,"District Court, D. South Carolina",Valid_DOE_Infringement
+DOCKET_Case_No._13_C_3418,"Not Dead Yet Manufacturing, Inc. v. Pride Solutions, LLC",2016-11-28T00:00:00-08:00,"District Court, N.D. Illinois",Valid_DOE_Infringement
+DOCKET_11-cv-4256(JSR),"Tomita Technologies USA, LLC v. Nintendo Co.",2016-04-24T00:00:00-07:00,"District Court, S.D. New York",Valid_DOE_Infringement
+DOCKET_2017-1036,"Nalco Company v. Chem-Mod, LLC",2018-02-27T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_C.A._No._14-28-LPS,"Kraft Foods Group Brands LLC v. TC Heartland, LLC",2017-01-12T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_24-1936,"Teva Branded Pharmaceutical Products R&D, Inc. v. Amneal Pharmaceuticals of New York, LLC",2024-12-20T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_2015-1329;_2015-1388,"Power Integrations, Inc. v. Fairchild Semiconductor International, Inc.",2016-12-12T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_2015-1329;_2015-1388,"Power Integrations, Inc. v. Fairchild Semiconductor International, Inc.",2016-12-12T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Case_No._13-0116-CV-W-ODS,"Deflecto, LLC v. Dundas Jafine Inc.",2015-11-04T00:00:00-08:00,"District Court, W.D. Missouri",Valid_DOE_Infringement
+DOCKET_2017-1645,Mylan Institutional LLC v. Aurobindo Pharma Ltd.,2017-05-19T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_21-1963,"Evolusion Concepts, Inc. v. Hoc Events, Inc.",2022-01-14T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_No._03:13-cv-00968-HZ,"Skedco, Inc. v. Strategic Operations, Inc.",2015-12-08T00:00:00-08:00,"District Court, D. Oregon",Valid_DOE_Infringement
+DOCKET_Civ._No._13-148-SLR,"Auxilium Pharmaceuticals, Inc. v. Upsher-Smith Laboratories, Inc.",2013-12-04T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_2013-1397,Gemalto S.A. v. Htc Corporation,2014-06-19T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_CASE_NO._2:10-CV-00279-JRG,"OPTi, Inc. v. VIA Technologies, Inc.",2014-08-29T00:00:00-07:00,"District Court, E.D. Texas",Valid_DOE_Infringement
+"DOCKET_2010-1145,_2010-1177","Siemens Medical Solutions Usa, Inc. v. Saint-Gobain Ceramics & Plastics, Inc.",2011-06-07T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Case_No._3:14–cv–02864–JD,Johnstech Int'l Corp. v. JF Microtechnology SDN BHD,2018-06-08T00:00:00-07:00,"District Court, N.D. California",Valid_DOE_Infringement
+DOCKET_No._4:13-CV-53_RLW,Sudden Valley Supply LLC v. Ziegmann,2015-03-09T00:00:00-07:00,"District Court, E.D. Missouri",Valid_DOE_Infringement
+DOCKET_2012-1018,"Brilliant Instruments, Inc. v. Guidetech, LLC.",2013-02-20T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_C.A._No._10-915-LPS,"Astrazeneca UK Ltd v. Watson Laboratories, Inc. (NV)",2012-11-21T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+"DOCKET_2014-1437,_2014-1485","Wi-Lan, Inc. v. Apple Inc.",2016-01-08T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_No._16_C_5298,Lecat's Ventriloscope v. MT Tool & Mfg.,2018-11-20T00:00:00-08:00,"District Court, E.D. Illinois",Valid_DOE_Infringement
+DOCKET_C.A._No._08-309-LPS,"Power Integrations, Inc. v. Fairchild Semiconductor International Inc.",2013-03-29T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_Civil_No._13-2224_ADM/LIB,"LTJ Enterprises, Inc. v. Custom Marketing Co.",2016-03-10T00:00:00-08:00,"District Court, D. Minnesota",Valid_DOE_Infringement
+DOCKET_2014-1184,Cadence Pharmaceuticals Inc. v. Exela Pharma Sciences LLC,2015-03-23T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Civil_Action_No._2004-1785,Intex Recreation Corporation v. Team Worldwide Corporation,2014-03-10T00:00:00-07:00,"District Court, District of Columbia",Valid_DOE_Infringement
+DOCKET_Civil_Action_No._2007-0416,EPOS Technologies Ltd. v. Pegasus Technologies Ltd.,2013-01-10T00:00:00-08:00,"District Court, District of Columbia",Valid_DOE_Infringement
+DOCKET_Case_No._2:12-cv-00053-GMN-NJK,Aevoe Corp. v. AE Tech Co.,2014-08-20T00:00:00-07:00,"District Court, D. Nevada",Valid_DOE_Infringement
+"DOCKET_2013-1270,_2013-1387","Source Vagabond Systems Ltd. v. Hydrapak, Inc.",2014-06-05T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Case_No._1:07CV3565,"Hickok Inc. v. Systech International, LLC",2015-09-24T00:00:00-07:00,"District Court, N.D. Ohio",Valid_DOE_Infringement
+DOCKET_Case_No._C10-2102_RAJ,"Allvoice Developments U.S., LLC v. Microsoft Corp.",2013-12-23T00:00:00-08:00,"District Court, W.D. Washington",Valid_DOE_Infringement
+DOCKET_No._15_CV_02465-LTS,Ottah v. BMW,2017-02-01T00:00:00-08:00,"District Court, S.D. New York",Valid_DOE_Infringement
+DOCKET_C-08-05568_RMW,Central Institute for Experimental Animals v. Jackson Laboratory,2010-06-01T00:00:00-07:00,"District Court, N.D. California",Valid_DOE_Infringement
+DOCKET_Civil_Action_No._3:13cv679,Macronix International Co. v. Spansion Inc.,2014-03-10T00:00:00-07:00,"District Court, E.D. Virginia",Valid_DOE_Infringement
+"DOCKET_Civil_Action_Nos._13-925-RGA,_13-1015-RGA","Fresenius Kabi USA, LLC v. Dr. Reddy's Laboratories, Ltd.",2014-08-25T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_Case_No._13-C-1005,Kahr v. Cole,2016-11-18T00:00:00-08:00,"District Court, E.D. Wisconsin",Valid_DOE_Infringement
+"DOCKET_Civil_Action_09-10293-GAO,_09-11550-GAO","Ascion, LLC v. Ruoey Lung Enterprise Corp.",2011-09-28T00:00:00-07:00,"District Court, D. Massachusetts",Valid_DOE_Infringement
+"DOCKET_2011-1584,_2011-1585,_2011-1586","Pozen Inc. v. Par Pharmaceutical, Inc.",2012-09-28T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_24-1551,"Adnexus Inc. v. Meta Platforms, Inc.",2025-12-05T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Case_No._12-cv-05501-SI,"Verinata Health, Inc. v. Ariosa Diagnostics, Inc.",2017-02-14T00:00:00-08:00,"District Court, N.D. California",Valid_DOE_Infringement
+DOCKET_Civil_Action_No._09-865-LPS,"Cooper Notification, Inc. v. Twitter, Inc.",2012-05-25T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_No._14-cv-062-wmc,"Wisconsin Alumni Research Foundation v. Apple, Inc.",2015-09-29T00:00:00-07:00,"District Court, W.D. Wisconsin",Valid_DOE_Infringement
+DOCKET_Case_No._SACV_13-00043_AG_(ANx),"Mortgage Grader, Inc. v. Costco Wholesale Corp.",2015-01-12T00:00:00-08:00,"District Court, C.D. California",Valid_DOE_Infringement
+DOCKET_Civil_Action_No._10-1055-RGA,"Robocast, Inc. v. Microsoft Corp.",2014-02-21T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_Civil_Action_06-12146-WGY,"NewRiver, Inc. v. NEWKIRK PRODUCTS, INC.",2009-12-16T00:00:00-08:00,"District Court, D. Massachusetts",Valid_DOE_Infringement
+DOCKET_Civil_Action_No._2:12cv452,"Baby Jogger, LLC v. Britax Child Safety, Inc.",2013-11-19T00:00:00-08:00,"District Court, E.D. Virginia",Valid_DOE_Infringement
+DOCKET_No._08_C_6584,"McDavid Knee Guard, Inc. v. Nike USA, Inc.",2011-08-17T00:00:00-07:00,"District Court, N.D. Illinois",Valid_DOE_Infringement
+DOCKET_2011-1392,"Mirror Worlds, LLC v. Apple Inc.",2012-09-04T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_2016-1357,Arcelormittal v. Ak Steel Corporation,2017-05-16T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Case_09-20940-CIV,"Zamora Radio, LLC v. Last. Fm, Ltd.",2010-11-05T00:00:00-07:00,"District Court, S.D. Florida",Valid_DOE_Infringement
+DOCKET_Civ._Action_07-1788_(KSH),"EKR Therapeutics, Inc. v. Sun Pharmaceutical Industries, Ltd.",2009-07-31T00:00:00-07:00,"District Court, D. New Jersey",Valid_DOE_Infringement
+DOCKET_19-1725,McZeal v. Sprint Nextel Corp.,2007-09-14T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Civil_Action_No._16-679-RGA,"Zimmer Surgical, Inc. v. Stryker Corp.",2019-03-07T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_2011-1346,"Sandisk Corp. v. Kingston Technology Co., Inc.",2012-10-09T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_Civil_Action_05-12572-NMG,Haemonetics Corp. v. Baxter Healthcare Corp.,2008-09-16T00:00:00-07:00,"District Court, D. Massachusetts",Valid_DOE_Infringement
+DOCKET_Case_No._1:13-cv-451_(GBL/TCB),"MiTile, Ltd. v. Hasbro, Inc.",2013-10-30T00:00:00-07:00,"District Court, E.D. Virginia",Valid_DOE_Infringement
+DOCKET_2008-1021,"Roche Palo Alto LLC v. Apotex, Inc.",2008-07-09T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_No._4:17–cv–00186–RGE–CFB,"Summers Mfg. Co. v. Tri-County AG, LLC",2017-11-29T00:00:00-08:00,"District Court, S.D. Iowa",Valid_DOE_Infringement
+DOCKET_Civil_Action_03-484-MPT,Commissariat À L'Energie Atomique v. Samsung Electronics Co.,2007-11-02T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+"DOCKET_2010-1145,_2010-1177","Siemens Medical Solutions Usa, Inc. v. Saint-Gobain Ceramins & Plastics, Inc.",2011-02-24T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+"DOCKET_Civ._No._10-050-SLR,_Civ._No._13-685-SLR",ArcelorMittal France v. AK Steel Corp.,2015-12-04T00:00:00-08:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_1:02-cv-00070,"Spiroflow Systems, Inc. v. Flexicon Corp.",2007-08-24T00:00:00-07:00,"District Court, W.D. North Carolina",Valid_DOE_Infringement
+DOCKET_No._11_Civ._5383(JSR),"Eastcott v. Hasselblad A/S, Hasselblad USA Inc.",2012-09-24T00:00:00-07:00,"District Court, S.D. New York",Valid_DOE_Infringement
+DOCKET_Civil_Action_07-0251,Judkins v. HT WINDOW FASHIONS CORP.,2010-07-08T00:00:00-07:00,"District Court, W.D. Pennsylvania",Valid_DOE_Infringement
+"DOCKET_Civil_Action_No._13-537-RGA,_Civil_Action_No._13-538-RGA,_Civil_Action_No._13-539-RGA,_Civil_Action_No._13-540-RGA,_Civil_Action_No._13-541-RGA,_Civil_Action_No._13-542-RGA,_Civil_Action_No._13-712-RGA",Vehicle Operation Technologies LLC v. American Honda Motor Co.,2014-09-12T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_Civil_Action_04-1025_(RWR)(JMF),Michilin Prosperity Co. v. Fellowes Manufacturing Co.,2006-05-01T00:00:00-07:00,"District Court, District of Columbia",Valid_DOE_Infringement
+DOCKET_Case_09-20940-CIV,"Zamora Radio, LLC v. LAST. FM, LTD.",2010-11-05T00:00:00-07:00,"District Court, S.D. Florida",Valid_DOE_Infringement
+"DOCKET_2013-1576,_2013-1577","Warsaw Orthopedic, Inc. v. Nuvasive, Inc.",2015-03-02T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_1:01-cv-10165,"Depuy Spine, Inc. v. Medtronic Sofamor Danek, Inc.",2008-02-06T00:00:00-08:00,"District Court, D. Massachusetts",Valid_DOE_Infringement
+DOCKET_24-1509,"Bissell, Inc. v. Itc",2026-05-11T00:00:00-07:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_06-CV-767-BR,"Blount, Inc. v. Trilink Saw Chain, LLC",2008-12-31T00:00:00-08:00,"District Court, D. Oregon",Valid_DOE_Infringement
+DOCKET_No._1:06-cv-01017-SEB-JMS,"Eli Lilly & Co. v. Teva Pharmaceuticals USA, Inc.",2009-04-22T00:00:00-07:00,"District Court, S.D. Indiana",Valid_DOE_Infringement
+"DOCKET_2016-1126,_2016-1142","AngioScore, Inc. v. TriReme Medical, LLC",2016-11-08T00:00:00-08:00,Court of Appeals for the Federal Circuit,Valid_DOE_Infringement
+DOCKET_C_07-00692_WHA,"Geo. M. Martin Co. v. Alliance MacHine Systems International, LLC",2008-04-29T00:00:00-07:00,"District Court, N.D. California",Valid_DOE_Infringement
+DOCKET_C.A._No._16-187-LPS,"Plastic Omnium Advanced Innovation v. Donghee Am., Inc.",2018-05-22T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_No._6:12-cv-00498-YK,"NXP B.V. v. Blackberry, Ltd.",2014-10-21T00:00:00-07:00,"District Court, M.D. Florida",Valid_DOE_Infringement
+DOCKET_Civil_Action_3:06cv400,Lupin Ltd. v. Abbott Laboratories,2007-06-14T00:00:00-07:00,"District Court, E.D. Virginia",Valid_DOE_Infringement
+DOCKET_01-CV-1974,Cornell University v. Hewlett-Packard Co.,2009-04-24T00:00:00-07:00,"District Court, N.D. New York",Valid_DOE_Infringement
+DOCKET_Case_09-20940-CIV,"Zamora Radio, LLC v. Last. Fm, Ltd.",2010-11-05T00:00:00-07:00,"District Court, S.D. Florida",Valid_DOE_Infringement
+DOCKET_23-2412,Abbott Laboratories v.,2024-03-11T00:00:00-07:00,Court of Appeals for the Third Circuit,Valid_DOE_Infringement
+DOCKET_04-3511_(JNE/JJG),Allan Block Corp. v. E. Dillon & Co.,2007-08-20T00:00:00-07:00,"District Court, D. Minnesota",Valid_DOE_Infringement
+DOCKET_4:04-cv-00669,"Southwestern Bell Telephone, L.P. v. Arthur Collins, Inc.",2006-09-26T00:00:00-07:00,"District Court, N.D. Texas",Valid_DOE_Infringement
+DOCKET_CAUSE_NO.:_1:15–CV–26–TLS,"Agri-Labs Holding LLC v. Taplogic, LLC",2018-01-16T00:00:00-08:00,"District Court, N.D. Indiana",Valid_DOE_Infringement
+DOCKET_Civ._08-309-LPS,"Power Integrations, Inc. v. Fairchild Semiconductor International, Inc.",2010-10-05T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_Case_6:08_CV_88,"Mirror Worlds, LLC v. Apple, Inc.",2011-04-04T00:00:00-07:00,"District Court, E.D. Texas",Valid_DOE_Infringement
+DOCKET_Civil_Action_04-1025(RWR)(JMF),Michilin Prosperity Co. v. Fellowes Manufacturing Co.,2006-08-30T00:00:00-07:00,"District Court, District of Columbia",Valid_DOE_Infringement
+DOCKET_Civ._Action_No._11-409-LPS-CJB,Medicis Pharmaceutical Corp. v. Actavis Mid Atlantic LLC,2012-04-30T00:00:00-07:00,"District Court, D. Delaware",Valid_DOE_Infringement
+DOCKET_95-728,Warner-Jenkinson Co. v. Hilton Davis Chemical Co.,1997-03-03T00:00:00-08:00,Supreme Court of the United States,Estoppel_Blocker
+DOCKET_93-1088,"Hilton Davis Chemical Co. v. Warner-Jenkinson Company, Inc.",1995-08-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_2018-2126;_2018-2127;_2018-2128,"Eli Lilly and Company v. Hospira, Inc.",2019-08-09T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civil_Action_No._18-1953-CFC,"Eagle Pharm., Inc. v. Slayback Pharma LLC",2019-05-09T00:00:00-07:00,"District Court, D. Delaware",Estoppel_Blocker
+"DOCKET_2018-1397,_2018-1453","Ucb, Inc. v. Watson Laboratories Inc.",2019-06-24T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civ._No._12–487–JFB,Sprint Commc'ns Co. v. Cox Commc'ns Inc.,2017-11-09T00:00:00-08:00,"District Court, D. Delaware",Estoppel_Blocker
+DOCKET_15-175,Iris Corporation Berhad v. United States,2020-05-14T00:00:00-07:00,United States Court of Federal Claims,Estoppel_Blocker
+DOCKET_Cause_No._2:14-CV-238-PPS-JEM,"Stopinc Aktiengesellschaft v. J.W. Hicks, Inc.",2015-09-17T00:00:00-07:00,"District Court, N.D. Indiana",Estoppel_Blocker
+DOCKET_Civ._Action_5:03-CV-1120_(DEP),Sears Petroleum & Transport Corp. v. Archer Daniels Midland Co.,2008-05-20T00:00:00-07:00,"District Court, N.D. New York",Estoppel_Blocker
+DOCKET_19-1579,"Pacific Coast Marine Windshields Ltd. v. Malibu Boats, LLC",2014-01-08T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_2014-1140,"Emd Millipore Corporation v. Allpure Technologies, Inc.",2014-09-29T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civil_Action_No._10-11597-RGS,"EveryScape, Inc. v. Adobe Systems, Inc.",2014-07-16T00:00:00-07:00,"District Court, D. Massachusetts",Estoppel_Blocker
+DOCKET_Case_No._1:16-cv-00308-TWP-MPB,"Eli Lilly & Co. v. Dr. Reddy's Labs., Ltd.",2018-06-22T00:00:00-07:00,"District Court, S.D. Indiana",Estoppel_Blocker
+DOCKET_C-09-0042-EDL,Zircon Corp. v. Stanley Works,2010-05-14T00:00:00-07:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_4:07-cv-00289,"MHL TEK, LLC v. Nissan Motor Co.",2010-02-24T00:00:00-08:00,"District Court, E.D. Texas",Estoppel_Blocker
+DOCKET_S-06-783,"New Tek Mfg., Inc. v. Beehner",2008-06-27T00:00:00-07:00,Nebraska Supreme Court,Estoppel_Blocker
+DOCKET_Civil_Action_03-10038-RGS,"Mbo Laboratories, Inc. v. Becton, Dickinson & Co.",2011-05-06T00:00:00-07:00,"District Court, D. Massachusetts",Estoppel_Blocker
+DOCKET_Civil_Action_No._15-13099-FDS,"Purdue Pharma L.P. v. Collegium Pharm., Inc.",2018-09-28T00:00:00-07:00,"District Court, District of Columbia",Estoppel_Blocker
+DOCKET_2007-1117,US Philips Corp. v. Iwasaki Elec. Co. Ltd.,2007-11-02T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_2015-1407,"Spectrum Pharmaceuticals, Inc. v. Sandoz Inc.",2015-10-02T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_CV_10-00551_SJO(RZX),"Dahl v. SWIFT DISTRIBUTIONS, INC.",2010-11-19T00:00:00-08:00,"District Court, C.D. California",Estoppel_Blocker
+DOCKET_2009-1026,"Nystrom v. Trex Co., Inc.",2009-09-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_CIVIL_ACTION_NO._15–1720,"Wright's Well Control Servs., LLC v. Oceaneering Int'l, Inc.",2018-01-22T00:00:00-08:00,"District Court, E.D. Louisiana",Estoppel_Blocker
+DOCKET_Civ.A._3:03-2837-CMC,"Decisioning.com, Inc. v. TD Ameritrade Holding Corp.",2007-03-28T00:00:00-07:00,"District Court, D. South Carolina",Estoppel_Blocker
+DOCKET_No._14_Civ._5758(KAM)(AKT),"Mich & Mich TGR, Inc. v. Brazabra",2015-09-04T00:00:00-07:00,"District Court, E.D. New York",Estoppel_Blocker
+DOCKET_09_Civ._1905(LBS),"Duramed Pharmaceuticals, Inc. v. Paddock Laboratories, Inc.",2010-06-01T00:00:00-07:00,"District Court, S.D. New York",Estoppel_Blocker
+DOCKET_Civil_Action_10-0048,"Shield Pack, LLC v. Cdf Corp.",2010-09-13T00:00:00-07:00,"District Court, W.D. Louisiana",Estoppel_Blocker
+"DOCKET_2008-1240,_2008-1253,_2008-1401","DePuy Spine, Inc. v. Medtronic Sofamor Danek, Inc.",2009-06-01T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_2010-1419,"Duramed Pharmaceuticals, Inc. v. Paddock Laboratories, Inc.",2011-07-21T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Case_C07-5158RBL,"A.G. Design & Associates, LLC v. Trainman Lantern Co.",2008-06-20T00:00:00-07:00,"District Court, W.D. Washington",Estoppel_Blocker
+DOCKET_2016-1275;_2016-1575,Jang v. Boston Scientific Corporation,2017-09-29T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_No._1:14cv1038(LMB/TCB),"UCB, Inc. v. Yeda Research & Development Co.",2015-07-30T00:00:00-07:00,"District Court, E.D. Virginia",Estoppel_Blocker
+DOCKET_2006-1407,Aquatex Industries v. Techniche Solutions [Reposted With Cover Sheet],2007-02-27T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Case_2:07-cv-1279,Simmons v. Cook,2010-03-29T00:00:00-07:00,"District Court, S.D. Ohio",Estoppel_Blocker
+DOCKET_04_CV_1993(RDJ)(SMG),"VAN BLARCOM CLOSURES, INC. v. Owens-Illinois, Inc.",2007-08-24T00:00:00-07:00,"District Court, E.D. New York",Estoppel_Blocker
+DOCKET_95-1066,"Festo Corporation v. Shoketsu Kinzoku Kogyo Kabushiki Co., Ltd., A/K/A Smc Corporation, and Smc Pneumatics, Inc.",2003-11-05T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civil_Action_No._10-11597-RGS,"Everyscape, Inc. v. Adobe Systems, Inc.",2014-05-30T00:00:00-07:00,"District Court, D. Massachusetts",Estoppel_Blocker
+DOCKET_95-1066,"Festo Corporation v. Shoketsu Kinzoku Kogyo Kabushiki Co., Ltd., A/K/A Smc Corporation, and Smc Pneumatics, Inc.",2000-11-29T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civil_Action_2:06cv569,"Nystrom v. TREX CO., INC.",2008-05-16T00:00:00-07:00,"District Court, E.D. Virginia",Estoppel_Blocker
+DOCKET_22-1906,Vlsi Technology LLC v. Intel Corporation,2023-12-04T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_3:09-mj-00102,"Seirus Innovative Accessories, Inc. v. Cabela's Inc.",2011-10-25T00:00:00-07:00,"District Court, S.D. California",Estoppel_Blocker
+"DOCKET_C_99-1968_CRB,_C_00-0145_CRB","ACLARA Biosciences, Inc. v. Caliper Technologies Corp.",2000-12-11T00:00:00-08:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_Case_No._14-13575,"SFP Works, LLC v. Buffalo Armory LLC",2016-10-31T00:00:00-07:00,"District Court, E.D. Michigan",Estoppel_Blocker
+"DOCKET_98-1063,_98-1077","Sextant Avionique, S.A. v. Analog Devices, Inc., Defendant-Cross-Appellant",1999-02-26T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_04_C_836,Abbott Laboratories v. Baxter Healthcare Corp.,2009-09-17T00:00:00-07:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_Case_08-C-451,Alwin Manufacturing Co. v. Global Plastics,2009-04-21T00:00:00-07:00,"District Court, E.D. Wisconsin",Estoppel_Blocker
+DOCKET_Civ._No._11-615-SLR,Motivation Innovations LLC v. Ulta Salon Cosmetics & Fragrance Inc.,2014-07-22T00:00:00-07:00,"District Court, D. Delaware",Estoppel_Blocker
+DOCKET_C_01-3908_CRB,"Business Objects, S.A. v. Microstrategy, Inc.",2003-08-29T00:00:00-07:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_Case_SACV_07-00987_CJC_(RNBx),"QR SPEX, INC. v. Motorola, Inc.",2008-12-04T00:00:00-08:00,"District Court, C.D. California",Estoppel_Blocker
+DOCKET_No._16-cv-153-RGA,TC Tech. LLC v. Sprint Corp.,2019-04-15T00:00:00-07:00,"District Court, D. Delaware",Estoppel_Blocker
+DOCKET_2005-1492,Festo Corp. v. Shoketsu Kinzoku Kogyo Kabushiki Co.,2007-07-05T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_C-04-5055_EMC,"Wham-O, Inc. v. Sport Dimension, Inc.",2005-11-09T00:00:00-08:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_5:04cv22,"L.B. Plastics, Inc. v. Amerimax Home Products, Inc.",2006-05-16T00:00:00-07:00,"District Court, W.D. North Carolina",Estoppel_Blocker
+DOCKET_95-1066,"Festo Corporation v. Shoketsu Kinzoku Kogyo Kabushiki Co., Ltd., A/K/A Smc Corporation, and Smc Pneumatics, Inc.",1999-04-19T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_C_05-03955_MHP,"Regents of the University of California v. Dako North America, Inc.",2009-04-30T00:00:00-07:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_Civ.A._01-1213(JDB),"Intex Recreation Corp. v. Metalast, S.A. Sociedad Unipersonal",2005-11-17T00:00:00-08:00,"District Court, District of Columbia",Estoppel_Blocker
+DOCKET_00-1012,"Pioneer Magnetics, Inc. v. Micro Linear Corporation",2003-06-02T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_CIV.A.02-123-KAJ,Philips Electronics North America Corp. v. Contec Corp.,2004-04-06T00:00:00-07:00,"District Court, D. Delaware",Estoppel_Blocker
+DOCKET_C_00-4403_MHP,"Glaxo Wellcome, Inc. v. Impax Laboratories, Inc.",2002-08-21T00:00:00-07:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_98-1552,"K-2 Corporation v. Salomon S.A. And Salomon/north America, Inc.",1999-09-13T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_98-1552,"K-2 Corporation v. Salomon S.A. And Salomon/north America, Inc.",1999-09-13T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_00-1012,"Pioneer Magnetics, Inc. v. Micro Linear Corporation",2001-01-23T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_CIV.A._99-11892-WGY,"Control Resources, Inc. v. Delta Electronics, Inc.",2001-03-30T00:00:00-08:00,"District Court, D. Massachusetts",Estoppel_Blocker
+"DOCKET_3:98CV818_(EBB),_3:99CV1775_(EBB)","jeneric/pentron v. Dillon Company, Chemichl Inc.",2001-08-29T00:00:00-07:00,"District Court, D. Connecticut",Estoppel_Blocker
+DOCKET_CIV.A.96-2296-KHV,"Kustom Signals, Inc. v. Applied Concepts, Inc.",2003-03-04T00:00:00-08:00,"District Court, D. Kansas",Estoppel_Blocker
+DOCKET_Civil_Action_04-4939,"Synergetics, Inc. v. Peregrine Surgical, Ltd.",2006-04-06T00:00:00-07:00,"District Court, E.D. Pennsylvania",Estoppel_Blocker
+DOCKET_CIV.A._97-CV-6885,"Graco Children's Products, Inc. v. Regalo International LLC",2001-04-17T00:00:00-07:00,"District Court, E.D. Pennsylvania",Estoppel_Blocker
+DOCKET_3:02-0914,"Aquatex Industries, Inc. v. Techniche Solutions",2004-09-27T00:00:00-07:00,"District Court, M.D. Tennessee",Estoppel_Blocker
+DOCKET_CIV.A.95-10496-RGS,"Biogen, Inc. v. Amgen Inc.",2000-09-25T00:00:00-07:00,"District Court, D. Massachusetts",Estoppel_Blocker
+DOCKET_Civil_Action_3:01-CV-0485,"ARLINGTON INDUSTRIESM, INC. v. Bridgeport Fittings, Inc.",2009-02-04T00:00:00-08:00,"District Court, M.D. Pennsylvania",Estoppel_Blocker
+DOCKET_2:08-cv-982,Clark v. Walt Disney Co.,2009-10-09T00:00:00-07:00,"District Court, S.D. Ohio",Estoppel_Blocker
+DOCKET_2018-1205;_2018-1360,"Duncan Parking Technologies v. Ips Group, Inc.",2019-01-31T00:00:00-08:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_2:02-cv-00051,Smithkline Beecham Corp. v. Excel Pharmaceuticals Inc.,2002-08-02T00:00:00-07:00,"District Court, E.D. Virginia",Estoppel_Blocker
+DOCKET_No._97_C_4867,"Polillo v. Protel, Inc.",1998-03-27T00:00:00-08:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_Civil_Action_No._11-cv-00520-RM-BNB,"Health Grades, Inc. v. MDX Medical, Inc.",2014-10-23T00:00:00-07:00,"District Court, D. Colorado",Estoppel_Blocker
+DOCKET_C-1-97-668,"Alpha Enterprises, Inc. v. Tomato Land Display Systems, Inc.",2000-03-24T00:00:00-08:00,"District Court, S.D. Ohio",Estoppel_Blocker
+DOCKET_C-02-1673_JCS,"Competitive Technologies, Inc. v. Fujitsu Ltd.",2004-07-13T00:00:00-07:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_C-09-00036_RMW,"Fortinet, Inc. v. Palo Alto Networks, Inc.",2010-11-08T00:00:00-08:00,"District Court, N.D. California",Estoppel_Blocker
+DOCKET_97_C_3915,"Brita Wasser-Filter-Systeme GmbH v. Recovery Engineering, Inc.",1999-03-04T00:00:00-08:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_03_C_1001,Papst Licensing GmbH and Co. KG v. SUNONWEALTLH ELEC. MACH. IND. CO. LTD.,2004-08-25T00:00:00-07:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_03_C_1001,Papst Licensing GmbH and Co. KG v. SUNONWEALTLH ELEC. MACH. IND. CO. LTD.,2004-08-25T00:00:00-07:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_No._02-255_C,"Tritek Technologies, Inc. v. United States",2005-08-22T00:00:00-07:00,United States Court of Federal Claims,Estoppel_Blocker
+DOCKET_04_C_5312,"Trading Technologies International, Inc. v. eSpeed, Inc.",2007-06-20T00:00:00-07:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_2005-1001,"Primos, Inc. v. Hunter's Specialties, Inc.",2006-06-14T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_20-1517,Honeywell International Inc. v. Hamilton Sundstrand Corporation,2004-06-02T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_00_Civ._9451(CM),British Telecommunications PLC v. Prodigy Communications Corp.,2002-08-22T00:00:00-07:00,"District Court, S.D. New York",Estoppel_Blocker
+DOCKET_CV_03-1568_SJO,Winn Inc. v. Eaton Corp.,2003-06-17T00:00:00-07:00,"District Court, C.D. California",Estoppel_Blocker
+DOCKET_98-CV-485C(F),Moore U.S.A. Inc. v. Standard Register Co.,2001-03-22T00:00:00-08:00,"District Court, W.D. New York",Estoppel_Blocker
+DOCKET_97-1017,Loral Fairchild Corporation v. Sony Corporation And Sony Electronics Inc.,1999-07-16T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civ_97-40370,Hilgraeve Corp. v. Symantec Corp.,2000-03-28T00:00:00-08:00,"District Court, E.D. Michigan",Estoppel_Blocker
+DOCKET_03-CV-6183_(JMR/FLN),"Nonin Medical, Inc. v. Konica Minolta Photo Imaging U.S.A., Inc.",2005-08-05T00:00:00-07:00,"District Court, D. Minnesota",Estoppel_Blocker
+DOCKET_No._03-1475,"State of California Department of Transportation v. Tycor Walls, Inc.",2004-07-15T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_3:97-cv-00041,"Pharmacia & Upjohn Co. v. Mylan Pharmaceuticals, Inc.",1998-03-31T00:00:00-08:00,"District Court, N.D. West Virginia",Estoppel_Blocker
+DOCKET_2:97CV00138,"Victus, Ltd. v. Collezione Europa U.S.A., Inc.",1998-10-26T00:00:00-08:00,"District Court, M.D. North Carolina",Estoppel_Blocker
+"DOCKET_Nos._02-1005,_02-1082",Honeywell International Inc. v. Hamilton Sundstrand Corp.,2004-06-02T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+"DOCKET_Nos._02-1613,_02-1614,_02-1615,_02-1616","Turn-Key-Tech, LLC v. National Film Laboratory, Inc.",2003-09-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Estoppel_Blocker
+DOCKET_Civil_Action_3:04-100,"Highland Tank & Mfg. Co. v. PS International, Inc.",2010-09-21T00:00:00-07:00,"District Court, W.D. Pennsylvania",Estoppel_Blocker
+DOCKET_8:99-cv-01781,"Innova/Pure Water, Inc. v. Safari Water Filtration Systems, Inc.",2003-10-28T00:00:00-08:00,"District Court, M.D. Florida",Estoppel_Blocker
+"DOCKET_00_C_6675,_01_C_0062","SRAM Corp. v. AD-II ENGINEERING, INC.",2001-07-09T00:00:00-07:00,"District Court, N.D. Illinois",Estoppel_Blocker
+DOCKET_Civ.A._MJG-97-1958,"Antonious v. Spalding & Evenflo Companies, Inc.",1998-05-29T00:00:00-07:00,"District Court, D. Maryland",Estoppel_Blocker
+DOCKET_23-1790,"Steuben Foods, Inc. v. Shibuya Hoppmann Corporation",2025-01-24T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_23-1790,"Steuben Foods, Inc. v. Shibuya Hoppmann Corporation",2025-01-24T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_23-2153,"Colibri Heart Valve LLC v. Medtronic Corevalve, LLC",2025-07-18T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Case_No._14-cv-04741-RS;_Case_No._16-cv-02581-RS,Amgen Inc. v. Sandoz Inc.,2017-12-19T00:00:00-08:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_2014-1829,"Advanced Steel Recovery, LLC v. X-Body Equipment, Inc.",2015-11-12T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_2018-1551;_2018-1552,Amgen Inc. v. Sandoz Inc.,2019-05-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_2015-2086,David Netzer Consulting Engineer LLC v. Shell Oil Co.,2016-05-27T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Case_No._1:16-cv-00308-TWP-MPB,"Eli Lilly & Co. v. Dr. Reddy's Labs., Ltd.",2018-06-22T00:00:00-07:00,"District Court, S.D. Indiana",Way_Mismatch_Controls
+DOCKET_24-1664,"Galderma Laboratories, L.P. v. Lupin Inc.",2024-12-06T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+"DOCKET_2013-1121,_2013-1195","Augme Technologies, Inc. v. Yahoo! Inc.",2014-06-20T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_2018-2126;_2018-2127;_2018-2128,"Eli Lilly and Company v. Hospira, Inc.",2019-08-09T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_04_C_5705,"Lexion Medical, LLC v. Northgate Technologies, Inc.",2009-04-27T00:00:00-07:00,"District Court, N.D. Illinois",Way_Mismatch_Controls
+"DOCKET_2008-1284,_2008-1340","Crown Packaging Technology, Inc. v. Rexam Beverage Can Co.",2009-03-17T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+"DOCKET_Nos._2011-1361,_2011-1492","Automated Transactions, LLC v. IYG Holding Co.",2012-04-23T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_C_05-03955_MHP,"Regents of the University of California v. Dako North America, Inc.",2009-04-30T00:00:00-07:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_15_Civ._5024,"Olaf Soot Design, LLC v. Daktronics, Inc.",2016-10-26T00:00:00-07:00,"District Court, S.D. New York",Way_Mismatch_Controls
+DOCKET_Civ._No._11-615-SLR,Motivation Innovations LLC v. Ulta Salon Cosmetics & Fragrance Inc.,2014-07-22T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_14-147,Bondyopadhyay v. United States,2018-02-09T00:00:00-08:00,United States Court of Federal Claims,Way_Mismatch_Controls
+DOCKET_Case_No._2:12-cv-00053-GMN-NJK,Aevoe Corp. v. AE Tech Co.,2014-08-20T00:00:00-07:00,"District Court, D. Nevada",Way_Mismatch_Controls
+DOCKET_2008-1169,"Welker Bearing Co. v. PhD, Inc.",2008-12-15T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV.A.96-2296-KHV,"Kustom Signals, Inc. v. Applied Concepts, Inc.",2003-03-04T00:00:00-08:00,"District Court, D. Kansas",Way_Mismatch_Controls
+DOCKET_07_CV_0623,"Chicago Board Options Exchange, Inc. v. INTERNATIONAL SECURITIES EXCHANGE, LLC",2011-03-02T00:00:00-08:00,"District Court, N.D. Illinois",Way_Mismatch_Controls
+"DOCKET_2018-1397,_2018-1453","Ucb, Inc. v. Watson Laboratories Inc.",2019-06-24T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV.A.98-788-JJF,"Nomos Corp. v. BrainLAB, Inc.",2003-01-10T00:00:00-08:00,"District Court, D. Delaware",Way_Mismatch_Controls
+"DOCKET_Nos._03-1367,_-1393",Novartis Pharmaceuticals Corp. v. Abbott Laboratories,2004-07-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Civil_Action_No._2007-0416,EPOS Technologies Ltd. v. Pegasus Technologies Ltd.,2013-01-10T00:00:00-08:00,"District Court, District of Columbia",Way_Mismatch_Controls
+DOCKET_CIV.A._01-11618-WGY,"Massachusetts Institute of Technology v. Lockheed Martin Global Telecommunications, Inc.",2003-03-18T00:00:00-08:00,"District Court, D. Massachusetts",Way_Mismatch_Controls
+DOCKET_Civil_3:09cv447,"WIAV SOLUTIONS LLC v. Motorola, Inc.",2010-08-11T00:00:00-07:00,"District Court, E.D. Virginia",Way_Mismatch_Controls
+DOCKET_Case_No._10_C_4053,"Celsis In Vitro, Inc. v. Cellzdirect, Inc.",2014-02-13T00:00:00-08:00,"District Court, N.D. Illinois",Way_Mismatch_Controls
+DOCKET_C_03-4969_SI,"Transonic Systems, Inc. v. Fresenius USA, Inc.",2006-04-04T00:00:00-07:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_Civil_Action_H-05-1416,"Absolute Software, Inc. v. Stealth Signal, Inc.",2010-07-21T00:00:00-07:00,"District Court, S.D. Texas",Way_Mismatch_Controls
+DOCKET_CV_F_06-0098_LJO_DLB,Parker-Hannifin Corp. v. Wix Filtration Corp.,2008-04-10T00:00:00-07:00,"District Court, E.D. California",Way_Mismatch_Controls
+"DOCKET_2008-1029,_2008-1030,_2008-1031,_2008-1032,_2008-1059","Cohesive Technologies, Inc. v. Waters Corp.",2008-10-07T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV.A._00-662-JJF,Ciena Corp. v. Corvis Corp.,2004-09-09T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+"DOCKET_2009-1058,_2009-1059","Medtronic Navigation, Inc. v. Brainlab Medizinische Computersysteme GMBH",2010-04-26T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_02_Civ._6195_SCR,"Aspex Eyewear, Inc. v. Altair Eyewear, Inc.",2007-04-02T00:00:00-07:00,"District Court, S.D. New York",Way_Mismatch_Controls
+"DOCKET_2008-1240,_2008-1253,_2008-1401","DePuy Spine, Inc. v. Medtronic Sofamor Danek, Inc.",2009-06-01T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_2008-1021,"Roche Palo Alto LLC v. Apotex, Inc.",2008-07-09T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Civil_03-1064_(DWF/RLE),"Cardiac Science, Inc. v. Koninklijke Philips Electronics N.V.",2006-12-11T00:00:00-08:00,"District Court, D. Minnesota",Way_Mismatch_Controls
+DOCKET_No._01-1038,Masimo Corp. v. Mallinckrodt Inc.,2001-08-08T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Civil_Action_No._11-770-RGA,HSM Portfolio LLC v. Elpida Memory Inc.,2016-02-11T00:00:00-08:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_Case_1:04cv1251,"Baran v. MEDICAL DEVICE TECHNOLOGIES, INC.",2009-09-30T00:00:00-07:00,"District Court, N.D. Ohio",Way_Mismatch_Controls
+DOCKET_No._4:13-CV-53_RLW,Sudden Valley Supply LLC v. Ziegmann,2015-03-09T00:00:00-07:00,"District Court, E.D. Missouri",Way_Mismatch_Controls
+DOCKET_Civ.A._96-589-SLR,"C.R. Bard, Inc. v. Medtronic, Inc.",2001-04-23T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_No._99-1349,"Kemco Sales, Inc. v. Control Papers Co.",2000-04-07T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_2005-1407,"Honeywell International, Inc. v. ITT Industries, Inc.",2006-06-22T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_99-1349,"Kemco Sales, Inc. v. Control Papers Company, Inc.",2000-04-07T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Civ.A._95-881-A,"Odetics, Inc. v. Storage Technology Corp.",1998-07-31T00:00:00-07:00,"District Court, E.D. Virginia",Way_Mismatch_Controls
+DOCKET_03_Civ._2604(SAS),Medinol Ltd. v. Guidant Corp.,2006-02-15T00:00:00-08:00,"District Court, S.D. New York",Way_Mismatch_Controls
+DOCKET_No._04-1124,"Ghaly v. Hasbro, Inc.",2004-09-29T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Case_No._SACV_13-00043_AG_(ANx),"Mortgage Grader, Inc. v. Costco Wholesale Corp.",2015-01-12T00:00:00-08:00,"District Court, C.D. California",Way_Mismatch_Controls
+DOCKET_03-74844,Eaton Corp. v. ZF MERITOR LLC,2007-05-31T00:00:00-07:00,"District Court, E.D. Michigan",Way_Mismatch_Controls
+DOCKET_Civ.A._99-286-RRM,"C.R. Bard, Inc. v. United States Surgical Corp.",2000-08-04T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+"DOCKET_CIV_04-0424_JB/LFG,_CIV_04-1295_JB/ACT","Leviton Manufacturing Co. v. Nicor, Inc.",2007-07-10T00:00:00-07:00,"District Court, D. New Mexico",Way_Mismatch_Controls
+DOCKET_Civil_Action_03-AR-1480,"VAE Nortrak North America, Inc. v. Progress Rail Services Corp.",2006-10-25T00:00:00-07:00,"District Court, N.D. Alabama",Way_Mismatch_Controls
+DOCKET_00-1475,"Bell Atlantic Network Services, Inc. v. Covad Communications Group, Inc.",2001-08-17T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Case_No._C10-2102_RAJ,"Allvoice Developments U.S., LLC v. Microsoft Corp.",2013-12-23T00:00:00-08:00,"District Court, W.D. Washington",Way_Mismatch_Controls
+DOCKET_Civil_95-290-P-H,Jewish Hospital of St. Louis v. IDEXX Laboratories,1997-06-10T00:00:00-07:00,"District Court, D. Maine",Way_Mismatch_Controls
+DOCKET_No._Civ._97-20010SW,"Faroudja Laboratories, Inc. v. Dwin Electronics, Inc.",2000-02-09T00:00:00-08:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_No._03-1162,"Minka Lighting, Inc. v. Craftmade Internatonal, Inc.",2004-01-16T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_05_CV_3449,"Chamberlain Group, Inc. v. Lear Corp.",2010-11-24T00:00:00-08:00,"District Court, N.D. Illinois",Way_Mismatch_Controls
+DOCKET_03-1364,"Nomos Corporation v. Brainlab Usa, Inc. And Brainlab, Inc.",2004-03-11T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV.02-156-SLR,Izumi Products Co. v. Koninklijke Philips Electronics N.V.,2004-04-27T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_06-12568,"Christiana Industries v. Empire Electronics, Inc.",2006-08-04T00:00:00-07:00,"District Court, E.D. Michigan",Way_Mismatch_Controls
+DOCKET_No._00-1475,"Bell Atlantic Network Services, Inc. v. Covad Communications Group, Inc.",2001-08-17T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_C-00-2255-DLJ,"E-Pass Technologies, Inc. v. 3 COM CORP.",2002-08-12T00:00:00-07:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_99-1564,"Kustom Signals, Inc. v. Applied Concepts, Inc. And John L. Aker",2001-09-05T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV._A._2:99CV712,"Bell Atlantic Network Services, Inc. v. Covad Communications Group, Inc.",2000-04-04T00:00:00-07:00,"District Court, E.D. Virginia",Way_Mismatch_Controls
+"DOCKET_99-1019,_99-1067","Ims Technology, Inc. v. Haas Automation, Inc. And Gene Francis Haas, Defendants-Cross",2000-03-27T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+"DOCKET_03-1160,_03-1161","The Toro Company, Plaintiff-Cross v. Deere & Company",2004-02-13T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_93-1047,"Warminster Fiberglass Company, Inc. v. Delta Fiberglass Structures, Inc., AKA Delta Reinforced Plastic Structures, Inc., Defendant/cross-Appellant",1994-03-17T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_01-1275,"Tate Access Floors, Inc. And Tate Access Floors Leasing, Inc. v. Interface Architectural Resources, Inc.",2002-02-07T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_CIV._1:00CV144,"SuperGuide Corp. v. DIRECTV ENTERPRISES, INC.",2002-07-02T00:00:00-07:00,"District Court, W.D. North Carolina",Way_Mismatch_Controls
+"DOCKET_Nos._00-1300,_00-1314,_00-1315","Unique Coupons, Inc. v. Northfield Corp.",2001-06-13T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_No._06-472C,"TDM America, LLC v. United States",2010-04-27T00:00:00-07:00,United States Court of Federal Claims,Way_Mismatch_Controls
+DOCKET_Civil_Action_H-06-0253,"TIP SYSTEMS, LLC v. SBC Operations, Inc.",2008-01-10T00:00:00-08:00,"District Court, S.D. Texas",Way_Mismatch_Controls
+"DOCKET_97-C-11,_97-C-566","Schreiber Foods, Inc. v. Beatrice Cheese, Inc.",2000-03-30T00:00:00-08:00,"District Court, E.D. Wisconsin",Way_Mismatch_Controls
+DOCKET_8:05CV175,"Centennial Molding, LLC v. Carlson",2005-11-21T00:00:00-08:00,"District Court, D. Nebraska",Way_Mismatch_Controls
+DOCKET_CIV_99-501_JRT/FLN,"Itron, Inc. v. Benghiat",2001-03-31T00:00:00-08:00,"District Court, D. Minnesota",Way_Mismatch_Controls
+DOCKET_3:02_CV_0425AS,"Zimmer, Inc. v. Howmedica Osteonics Corp.",2003-04-03T00:00:00-08:00,"District Court, N.D. Indiana",Way_Mismatch_Controls
+"DOCKET_02-272-MPT,_02-477-MPT",Inline Connection Corp. v. AOL Time Warner Inc.,2005-04-13T00:00:00-07:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_03-C-553-C,"Ardisam, Inc. v. Ameristep, Inc.",2004-08-02T00:00:00-07:00,"District Court, W.D. Wisconsin",Way_Mismatch_Controls
+DOCKET_97-1322,"Unidynamics Corporation v. Automatic Products International, Ltd.",1998-09-18T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+"DOCKET_01-CV-4340(WJM),_03-CV-4698(WJM)",Mosaid Technologies Inc. v. Samsung Electronics Co.,2005-04-01T00:00:00-08:00,"District Court, D. New Jersey",Way_Mismatch_Controls
+DOCKET_95-1505,Shelley K. Cole v. Kimberly-Clark Corporation,1997-02-18T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_95-1148,"Duz-Mor, Inc. v. Hein-Werner Corporation",1996-01-24T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_98-1552,"K-2 Corporation v. Salomon S.A. And Salomon/north America, Inc.",1999-09-13T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_97-1277,Leonard R. Kahn v. General Motors Corporation,1998-03-26T00:00:00-08:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_Nos._97-1322_to_97-1324_and_97-1375,"Unidynamics Corp. v. Automatic Products International, Ltd.",1998-09-18T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_C_99-3041-MWB,"Kudlacek v. DBC, INC.",2000-09-22T00:00:00-07:00,"District Court, N.D. Iowa",Way_Mismatch_Controls
+"DOCKET_C-1-98-690,_C-1-98-804",AK Steel Corp. v. Sollac & Ugine,2002-07-30T00:00:00-07:00,"District Court, S.D. Ohio",Way_Mismatch_Controls
+DOCKET_Civil_Action_05-608-MPT,"Crown Packaging Technology, Inc. v. Rexam Beverage Can Co.",2008-01-22T00:00:00-08:00,"District Court, D. Delaware",Way_Mismatch_Controls
+DOCKET_Civ.A._H-92-3189,"Altech Controls Corp. v. E.I.L. Instruments, Inc.",1999-09-21T00:00:00-07:00,"District Court, S.D. Texas",Way_Mismatch_Controls
+DOCKET_CIV._99CV2173-B(CGA),"GTE Wireless, Inc. v. Qualcomm, Inc.",2002-02-14T00:00:00-08:00,"District Court, S.D. California",Way_Mismatch_Controls
+DOCKET_5:99-cv-01934,"Boler Co. v. NEWAY ANCHORLOCK, INC.",2000-04-11T00:00:00-07:00,"District Court, N.D. Ohio",Way_Mismatch_Controls
+DOCKET_95-1378_(PG),Upjohn Co. v. Mova Pharmaceutical Corp.,1998-08-25T00:00:00-07:00,"District Court, D. Puerto Rico",Way_Mismatch_Controls
+DOCKET_C-02-1673_JCS,"Competitive Technologies, Inc. v. Fujitsu Ltd.",2004-07-13T00:00:00-07:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_95-1182,"Engel Industries, Inc. v. The Lockformer Company, Iowa Precision Industries, Inc. And Met-Coil Systems Corp.",1996-10-22T00:00:00-07:00,Court of Appeals for the Federal Circuit,Way_Mismatch_Controls
+DOCKET_C_95-3530_SI,Lockheed Martin Corp. v. Space Systems/Loral,2000-03-07T00:00:00-08:00,"District Court, N.D. California",Way_Mismatch_Controls
+DOCKET_CIVIL_ACTION_NO._10-11571-RWZ,"Skyhook Wireless, Inc. v. Google, Inc.",2015-02-18T00:00:00-08:00,"District Court, D. Massachusetts",Way_Mismatch_Controls
